@@ -1,0 +1,9437 @@
+[
+  {
+    "id": 1,
+    "referencia": "10116 -> 10826",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 2,
+    "referencia": "10002 -> 10102",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 3,
+    "referencia": "10003 -> 12579",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 4,
+    "referencia": "10004 -> 11771",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 5,
+    "referencia": "10005 -> 11769",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 6,
+    "referencia": "10007 -> 10124",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 7,
+    "referencia": "10025 -> 13062",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 8,
+    "referencia": "10026 -> 10052",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 9,
+    "referencia": "10026 -> 12089",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 10,
+    "referencia": "10026 -> 10122",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 11,
+    "referencia": "10027 -> 11350",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 12,
+    "referencia": "10027 -> 12041",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 13,
+    "referencia": "10027 -> 11139",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 14,
+    "referencia": "10027 -> 12553",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 15,
+    "referencia": "10027 -> 12006",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 16,
+    "referencia": "10027 -> 11686",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 17,
+    "referencia": "10027 -> 13011",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 18,
+    "referencia": "10028 -> 12396",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 19,
+    "referencia": "10028 -> 12509",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 20,
+    "referencia": "10028 -> 11587",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 21,
+    "referencia": "10028 -> 12930",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 22,
+    "referencia": "10029 -> 10902",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 23,
+    "referencia": "10013 -> 11187",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 24,
+    "referencia": "10013 -> 10341",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 25,
+    "referencia": "10032 -> 10118",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 26,
+    "referencia": "10032 -> 11179",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 27,
+    "referencia": "10036 -> 10318",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 28,
+    "referencia": "10015 -> 11677",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 29,
+    "referencia": "10015 -> 10149",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 30,
+    "referencia": "10019 -> 10010",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 31,
+    "referencia": "10019 -> 11827",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 32,
+    "referencia": "10019 -> 12164",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 33,
+    "referencia": "10019 -> 12061",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 34,
+    "referencia": "10019 -> 10963",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 35,
+    "referencia": "10019 -> 12922",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 36,
+    "referencia": "10019 -> 11767",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 37,
+    "referencia": "10019 -> 10155",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 38,
+    "referencia": "10019 -> 10423",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 39,
+    "referencia": "10019 -> 12113",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 40,
+    "referencia": "10019 -> 13061",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 41,
+    "referencia": "10023 -> 10671",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 42,
+    "referencia": "10023 -> 12108",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 43,
+    "referencia": "10023 -> 10652",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 44,
+    "referencia": "10024 -> 11577",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 45,
+    "referencia": "10024 -> 10207",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 46,
+    "referencia": "10041 -> 12869",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 47,
+    "referencia": "10041 -> 10743",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 48,
+    "referencia": "10041 -> 10153",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 49,
+    "referencia": "10043 -> 12743",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 50,
+    "referencia": "10045 -> 10457",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 51,
+    "referencia": "10050 -> 10579",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 52,
+    "referencia": "10052 -> 12089",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 53,
+    "referencia": "10052 -> 10122",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 54,
+    "referencia": "10053 -> 10671",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 55,
+    "referencia": "10053 -> 12637",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 56,
+    "referencia": "10055 -> 10766",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 57,
+    "referencia": "10056 -> 11339",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 58,
+    "referencia": "10057 -> 11017",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 59,
+    "referencia": "10057 -> 11765",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 60,
+    "referencia": "10057 -> 12454",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 61,
+    "referencia": "10057 -> 11304",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 62,
+    "referencia": "10057 -> 11961",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 63,
+    "referencia": "10057 -> 12059",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 64,
+    "referencia": "10057 -> 13039",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 65,
+    "referencia": "10057 -> 12707",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 66,
+    "referencia": "10057 -> 11668",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 67,
+    "referencia": "10057 -> 11295",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 68,
+    "referencia": "10057 -> 11290",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 69,
+    "referencia": "10058 -> 12778",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 70,
+    "referencia": "10113 -> 11590",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 71,
+    "referencia": "10113 -> 11614",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 72,
+    "referencia": "10113 -> 10120",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 73,
+    "referencia": "10113 -> 11687",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 74,
+    "referencia": "10113 -> 10358",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 75,
+    "referencia": "10118 -> 11836",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 76,
+    "referencia": "10118 -> 11179",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 77,
+    "referencia": "10119 -> 11401",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 78,
+    "referencia": "10121 -> 13016",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 79,
+    "referencia": "10121 -> 11615",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 80,
+    "referencia": "10061 -> 10424",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 81,
+    "referencia": "10063 -> 10860",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 82,
+    "referencia": "10067 -> 12240",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 83,
+    "referencia": "10068 -> 11792",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 84,
+    "referencia": "10068 -> 11345",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 85,
+    "referencia": "10068 -> 11730",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 86,
+    "referencia": "10069 -> 10896",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 87,
+    "referencia": "10069 -> 10823",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 88,
+    "referencia": "10070 -> 11434",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 89,
+    "referencia": "10073 -> 11834",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 90,
+    "referencia": "10076 -> 11131",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 91,
+    "referencia": "10077 -> 12997",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 92,
+    "referencia": "10082 -> 11971",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 93,
+    "referencia": "10085 -> 10406",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 94,
+    "referencia": "10090 -> 12535",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 95,
+    "referencia": "10105 -> 11983",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 96,
+    "referencia": "10079 -> 10011",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 97,
+    "referencia": "10079 -> 10912",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 98,
+    "referencia": "10079 -> 12481",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 99,
+    "referencia": "10079 -> 10589",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 100,
+    "referencia": "10274 -> 10482",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 101,
+    "referencia": "10110 -> 12518",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 102,
+    "referencia": "10123 -> 11247",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 103,
+    "referencia": "10158 -> 10169",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 104,
+    "referencia": "10165 -> 11404",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 105,
+    "referencia": "10165 -> 10362",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 106,
+    "referencia": "10166 -> 12897",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 107,
+    "referencia": "10135 -> 10437",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 108,
+    "referencia": "10177 -> 12428",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 109,
+    "referencia": "10140 -> 10958",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 110,
+    "referencia": "10141 -> 11478",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 111,
+    "referencia": "10141 -> 10428",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 112,
+    "referencia": "10142 -> 10151",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 113,
+    "referencia": "10143 -> 10373",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 114,
+    "referencia": "10144 -> 10472",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 115,
+    "referencia": "10147 -> 10015",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 116,
+    "referencia": "10151 -> 10044",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 117,
+    "referencia": "10151 -> 12457",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 118,
+    "referencia": "10151 -> 11884",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 119,
+    "referencia": "10151 -> 11676",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 120,
+    "referencia": "10151 -> 11983",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 121,
+    "referencia": "10151 -> 12057",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 122,
+    "referencia": "10152 -> 10671",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 123,
+    "referencia": "10152 -> 10231",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 124,
+    "referencia": "10161 -> 10769",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 125,
+    "referencia": "10162 -> 10147",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 126,
+    "referencia": "10163 -> 12923",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 127,
+    "referencia": "10164 -> 12925",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 128,
+    "referencia": "10192 -> 11389",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 129,
+    "referencia": "10192 -> 11799",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 130,
+    "referencia": "10193 -> 11954",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 131,
+    "referencia": "10190 -> 12691",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 132,
+    "referencia": "10198 -> 10163",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 133,
+    "referencia": "10199 -> 10164",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 134,
+    "referencia": "10205 -> 12971",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 135,
+    "referencia": "10206 -> 10962",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 136,
+    "referencia": "10209 -> 11872",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 137,
+    "referencia": "10212 -> 11873",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 138,
+    "referencia": "10214 -> 11423",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 139,
+    "referencia": "10214 -> 12878",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 140,
+    "referencia": "10215 -> 11705",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 141,
+    "referencia": "10216 -> 11094",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 142,
+    "referencia": "10227 -> 12128",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 143,
+    "referencia": "10227 -> 10840",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 144,
+    "referencia": "10229 -> 10130",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 145,
+    "referencia": "10218 -> 11672",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 146,
+    "referencia": "10222 -> 10833",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 147,
+    "referencia": "10223 -> 12633",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 148,
+    "referencia": "10224 -> 12273",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 149,
+    "referencia": "10225 -> 12773",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 150,
+    "referencia": "10226 -> 12859",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 151,
+    "referencia": "10220 -> 11861",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 152,
+    "referencia": "10236 -> 11434",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 153,
+    "referencia": "10236 -> 11713",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 154,
+    "referencia": "10240 -> 11291",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 155,
+    "referencia": "10245 -> 11191",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 156,
+    "referencia": "10246 -> 12286",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 157,
+    "referencia": "10239 -> 11946",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 158,
+    "referencia": "11068 -> 12451",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 159,
+    "referencia": "10257 -> 11842",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 160,
+    "referencia": "10258 -> 12453",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 161,
+    "referencia": "10252 -> 10145",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 162,
+    "referencia": "10252 -> 12651",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 163,
+    "referencia": "10252 -> 12772",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 164,
+    "referencia": "10261 -> 12513",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 165,
+    "referencia": "10242 -> 10000",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 166,
+    "referencia": "10242 -> 11627",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 167,
+    "referencia": "10242 -> 12092",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 168,
+    "referencia": "10242 -> 12071",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 169,
+    "referencia": "10248 -> 10171",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 170,
+    "referencia": "10247 -> 10173",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 171,
+    "referencia": "10247 -> 10489",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 172,
+    "referencia": "10248 -> 10694",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 173,
+    "referencia": "10173 -> 10896",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 174,
+    "referencia": "10173 -> 11584",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 175,
+    "referencia": "10173 -> 11336",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 176,
+    "referencia": "10173 -> 11776",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 177,
+    "referencia": "10278 -> 11297",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 178,
+    "referencia": "10280 -> 12353",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 179,
+    "referencia": "10064 -> 10842",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 180,
+    "referencia": "10285 -> 12567",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 181,
+    "referencia": "10286 -> 11928",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 182,
+    "referencia": "10286 -> 11232",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 183,
+    "referencia": "10286 -> 12861",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 184,
+    "referencia": "10286 -> 10979",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 185,
+    "referencia": "10290 -> 10252",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 186,
+    "referencia": "10312 -> 10591",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 187,
+    "referencia": "10000 -> 10840",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 188,
+    "referencia": "10000 -> 10030",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 189,
+    "referencia": "10000 -> 10742",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 190,
+    "referencia": "10000 -> 12110",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 191,
+    "referencia": "10000 -> 11323",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 192,
+    "referencia": "10318 -> 10415",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 193,
+    "referencia": "10318 -> 11480",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 194,
+    "referencia": "10319 -> 10529",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 195,
+    "referencia": "10320 -> 12941",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 196,
+    "referencia": "10323 -> 11681",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 197,
+    "referencia": "10329 -> 11605",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 198,
+    "referencia": "10330 -> 11558",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 199,
+    "referencia": "10330 -> 11696",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 200,
+    "referencia": "10330 -> 12180",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 201,
+    "referencia": "10330 -> 12915",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 202,
+    "referencia": "10331 -> 13021",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 203,
+    "referencia": "10334 -> 11694",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 204,
+    "referencia": "10334 -> 10886",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 205,
+    "referencia": "10334 -> 11912",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 206,
+    "referencia": "10336 -> 12470",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 207,
+    "referencia": "10336 -> 11322",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 208,
+    "referencia": "10336 -> 10535",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 209,
+    "referencia": "10336 -> 11321",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 210,
+    "referencia": "10336 -> 11276",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 211,
+    "referencia": "10343 -> 12474",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 212,
+    "referencia": "10351 -> 12767",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 213,
+    "referencia": "10117 -> 12890",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 214,
+    "referencia": "10117 -> 10659",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 215,
+    "referencia": "10341 -> 10175",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 216,
+    "referencia": "10341 -> 11145",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 217,
+    "referencia": "10341 -> 12106",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 218,
+    "referencia": "10341 -> 11002",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 219,
+    "referencia": "10341 -> 10637",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 220,
+    "referencia": "10341 -> 12794",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 221,
+    "referencia": "10341 -> 10907",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 222,
+    "referencia": "10341 -> 11595",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 223,
+    "referencia": "10341 -> 13003",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 224,
+    "referencia": "10341 -> 11164",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 225,
+    "referencia": "10362 -> 12138",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 226,
+    "referencia": "10358 -> 10121",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 227,
+    "referencia": "10358 -> 11475",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 228,
+    "referencia": "10358 -> 11477",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 229,
+    "referencia": "10360 -> 11556",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 230,
+    "referencia": "10353 -> 11512",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 231,
+    "referencia": "10353 -> 12229",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 232,
+    "referencia": "10354 -> 11181",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 233,
+    "referencia": "10367 -> 11565",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 234,
+    "referencia": "10369 -> 11854",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 235,
+    "referencia": "10377 -> 10199",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 236,
+    "referencia": "10366 -> 12529",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 237,
+    "referencia": "10373 -> 11651",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 238,
+    "referencia": "10376 -> 11150",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 239,
+    "referencia": "10378 -> 12471",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 240,
+    "referencia": "10386 -> 11639",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 241,
+    "referencia": "10393 -> 12543",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 242,
+    "referencia": "10394 -> 10492",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 243,
+    "referencia": "10396 -> 11227",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 244,
+    "referencia": "10398 -> 12156",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 245,
+    "referencia": "10399 -> 10412",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 246,
+    "referencia": "10399 -> 11306",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 247,
+    "referencia": "10399 -> 12548",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 248,
+    "referencia": "10399 -> 11040",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 249,
+    "referencia": "10399 -> 10576",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 250,
+    "referencia": "10399 -> 12200",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 251,
+    "referencia": "10405 -> 11593",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 252,
+    "referencia": "10405 -> 12293",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 253,
+    "referencia": "10407 -> 12437",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 254,
+    "referencia": "10413 -> 11117",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 255,
+    "referencia": "10409 -> 11537",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 256,
+    "referencia": "10410 -> 12476",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 257,
+    "referencia": "10415 -> 11480",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 258,
+    "referencia": "10416 -> 10594",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 259,
+    "referencia": "10417 -> 11064",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 260,
+    "referencia": "10418 -> 11342",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 261,
+    "referencia": "10419 -> 12253",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 262,
+    "referencia": "10422 -> 10488",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 263,
+    "referencia": "10429 -> 12926",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 264,
+    "referencia": "10431 -> 11146",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 265,
+    "referencia": "10435 -> 12492",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 266,
+    "referencia": "10437 -> 10725",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 267,
+    "referencia": "10436 -> 12043",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 268,
+    "referencia": "10442 -> 11991",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 269,
+    "referencia": "10445 -> 10245",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 270,
+    "referencia": "10446 -> 11278",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 271,
+    "referencia": "10450 -> 12399",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 272,
+    "referencia": "10454 -> 12874",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 273,
+    "referencia": "10456 -> 10809",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 274,
+    "referencia": "10466 -> 11846",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 275,
+    "referencia": "10469 -> 10105",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 276,
+    "referencia": "10471 -> 10896",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 277,
+    "referencia": "10471 -> 12415",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 278,
+    "referencia": "10473 -> 10671",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 279,
+    "referencia": "10473 -> 12851",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 280,
+    "referencia": "10473 -> 12135",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 281,
+    "referencia": "10473 -> 12697",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 282,
+    "referencia": "10473 -> 12742",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 283,
+    "referencia": "10473 -> 12526",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 284,
+    "referencia": "10478 -> 12967",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 285,
+    "referencia": "10482 -> 13004",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 286,
+    "referencia": "10483 -> 11008",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 287,
+    "referencia": "10493 -> 10031",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 288,
+    "referencia": "10493 -> 10051",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 289,
+    "referencia": "10493 -> 10081",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 290,
+    "referencia": "10493 -> 10167",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 291,
+    "referencia": "10493 -> 10294",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 292,
+    "referencia": "10493 -> 12872",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 293,
+    "referencia": "10493 -> 11533",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 294,
+    "referencia": "10493 -> 10916",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 295,
+    "referencia": "10493 -> 10971",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 296,
+    "referencia": "10493 -> 11287",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 297,
+    "referencia": "10493 -> 12884",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 298,
+    "referencia": "10493 -> 12103",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 299,
+    "referencia": "10502 -> 10230",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 300,
+    "referencia": "10506 -> 11467",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 301,
+    "referencia": "10507 -> 12959",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 302,
+    "referencia": "10513 -> 12290",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 303,
+    "referencia": "10520 -> 10157",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 304,
+    "referencia": "10520 -> 10293",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 305,
+    "referencia": "10520 -> 10335",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 306,
+    "referencia": "10520 -> 10480",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 307,
+    "referencia": "10520 -> 10493",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 308,
+    "referencia": "10520 -> 12713",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 309,
+    "referencia": "10520 -> 12379",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 310,
+    "referencia": "10520 -> 10718",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 311,
+    "referencia": "10520 -> 10969",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 312,
+    "referencia": "10520 -> 12195",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 313,
+    "referencia": "10520 -> 11430",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 314,
+    "referencia": "10520 -> 11241",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 315,
+    "referencia": "10564 -> 12189",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 316,
+    "referencia": "10523 -> 10441",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 317,
+    "referencia": "10522 -> 10491",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 318,
+    "referencia": "10480 -> 10014",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 319,
+    "referencia": "10480 -> 10184",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 320,
+    "referencia": "10480 -> 10262",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 321,
+    "referencia": "10480 -> 11618",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 322,
+    "referencia": "10480 -> 12987",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 323,
+    "referencia": "10480 -> 11534",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 324,
+    "referencia": "10480 -> 10794",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 325,
+    "referencia": "10480 -> 10816",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 326,
+    "referencia": "10480 -> 12224",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 327,
+    "referencia": "10533 -> 12768",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 328,
+    "referencia": "10527 -> 10330",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 329,
+    "referencia": "10531 -> 12015",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 330,
+    "referencia": "10532 -> 12965",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 331,
+    "referencia": "10489 -> 10173",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 332,
+    "referencia": "10490 -> 11222",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 333,
+    "referencia": "10537 -> 10083",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 334,
+    "referencia": "10537 -> 10154",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 335,
+    "referencia": "10537 -> 10282",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 336,
+    "referencia": "10535 -> 11892",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 337,
+    "referencia": "10535 -> 11136",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 338,
+    "referencia": "10536 -> 12646",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 339,
+    "referencia": "10536 -> 12412",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 340,
+    "referencia": "10536 -> 12406",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 341,
+    "referencia": "10537 -> 12937",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 342,
+    "referencia": "10537 -> 11646",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 343,
+    "referencia": "10537 -> 11525",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 344,
+    "referencia": "10537 -> 12540",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 345,
+    "referencia": "10537 -> 12045",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 346,
+    "referencia": "10537 -> 11316",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 347,
+    "referencia": "10541 -> 12016",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 348,
+    "referencia": "10543 -> 12385",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 349,
+    "referencia": "10543 -> 11787",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 350,
+    "referencia": "10549 -> 12552",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 351,
+    "referencia": "10558 -> 11317",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 352,
+    "referencia": "10558 -> 12132",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 353,
+    "referencia": "10558 -> 10651",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 354,
+    "referencia": "10560 -> 10159",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 355,
+    "referencia": "10560 -> 10516",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 356,
+    "referencia": "10560 -> 13009",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 357,
+    "referencia": "10560 -> 12800",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 358,
+    "referencia": "10560 -> 11585",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 359,
+    "referencia": "10560 -> 10720",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 360,
+    "referencia": "10560 -> 10613",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 361,
+    "referencia": "10563 -> 10399",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 362,
+    "referencia": "10563 -> 12407",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 363,
+    "referencia": "10563 -> 10741",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 364,
+    "referencia": "10572 -> 11987",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 365,
+    "referencia": "10572 -> 12523",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 366,
+    "referencia": "10572 -> 12072",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 367,
+    "referencia": "10572 -> 11294",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 368,
+    "referencia": "10575 -> 12433",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 369,
+    "referencia": "10575 -> 12209",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 370,
+    "referencia": "10579 -> 12870",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 371,
+    "referencia": "10584 -> 11095",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 372,
+    "referencia": "10586 -> 11373",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 373,
+    "referencia": "10587 -> 10917",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 374,
+    "referencia": "11749 -> 11568",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 375,
+    "referencia": "10589 -> 10871",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 376,
+    "referencia": "10590 -> 11868",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 377,
+    "referencia": "10591 -> 12438",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 378,
+    "referencia": "10594 -> 10066",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 379,
+    "referencia": "10593 -> 10067",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 380,
+    "referencia": "10594 -> 10295",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 381,
+    "referencia": "10593 -> 12100",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 382,
+    "referencia": "10593 -> 11289",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 383,
+    "referencia": "10593 -> 10727",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 384,
+    "referencia": "10594 -> 11540",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 385,
+    "referencia": "10594 -> 10878",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 386,
+    "referencia": "10594 -> 10887",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 387,
+    "referencia": "10594 -> 11825",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 388,
+    "referencia": "10594 -> 12655",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 389,
+    "referencia": "10594 -> 11993",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 390,
+    "referencia": "10594 -> 12484",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 391,
+    "referencia": "10594 -> 11075",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 392,
+    "referencia": "10594 -> 11371",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 393,
+    "referencia": "10594 -> 11236",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 394,
+    "referencia": "10594 -> 12558",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 395,
+    "referencia": "10594 -> 12097",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 396,
+    "referencia": "10594 -> 10953",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 397,
+    "referencia": "10594 -> 12698",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 398,
+    "referencia": "10594 -> 12819",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 399,
+    "referencia": "10594 -> 11560",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 400,
+    "referencia": "11028 -> 10595",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 401,
+    "referencia": "11028 -> 10641",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 402,
+    "referencia": "11028 -> 12083",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 403,
+    "referencia": "11028 -> 12338",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 404,
+    "referencia": "10596 -> 12542",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 405,
+    "referencia": "10595 -> 10237",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 406,
+    "referencia": "10595 -> 10308",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 407,
+    "referencia": "10595 -> 10316",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 408,
+    "referencia": "10595 -> 11200",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 409,
+    "referencia": "10595 -> 11030",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 410,
+    "referencia": "10595 -> 10993",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 411,
+    "referencia": "10595 -> 12734",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 412,
+    "referencia": "10595 -> 11177",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 413,
+    "referencia": "10595 -> 13030",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 414,
+    "referencia": "10595 -> 12986",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 415,
+    "referencia": "10595 -> 11421",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 416,
+    "referencia": "10602 -> 10060",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 417,
+    "referencia": "10612 -> 12979",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 418,
+    "referencia": "10629 -> 11924",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 419,
+    "referencia": "11773 -> 10242",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 420,
+    "referencia": "11773 -> 11142",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 421,
+    "referencia": "11773 -> 11331",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 422,
+    "referencia": "11773 -> 12882",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 423,
+    "referencia": "10631 -> 10466",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 424,
+    "referencia": "10630 -> 12505",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 425,
+    "referencia": "11775 -> 10114",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 426,
+    "referencia": "11774 -> 12280",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 427,
+    "referencia": "10633 -> 11860",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 428,
+    "referencia": "11780 -> 12498",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 429,
+    "referencia": "11780 -> 11997",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 430,
+    "referencia": "11778 -> 10350",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 431,
+    "referencia": "11778 -> 10712",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 432,
+    "referencia": "11778 -> 10846",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 433,
+    "referencia": "10636 -> 10082",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 434,
+    "referencia": "10637 -> 10272",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 435,
+    "referencia": "10637 -> 11089",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 436,
+    "referencia": "10637 -> 13051",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 437,
+    "referencia": "11783 -> 12855",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 438,
+    "referencia": "10643 -> 12578",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 439,
+    "referencia": "10644 -> 12990",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 440,
+    "referencia": "10641 -> 12434",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 441,
+    "referencia": "10641 -> 12363",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 442,
+    "referencia": "10641 -> 12459",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 443,
+    "referencia": "10641 -> 12435",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 444,
+    "referencia": "10641 -> 11128",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 445,
+    "referencia": "10641 -> 12187",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 446,
+    "referencia": "10624 -> 11612",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 447,
+    "referencia": "10682 -> 12450",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 448,
+    "referencia": "10663 -> 12086",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 449,
+    "referencia": "10664 -> 10496",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 450,
+    "referencia": "10665 -> 12462",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 451,
+    "referencia": "10669 -> 12333",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 452,
+    "referencia": "10670 -> 10889",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 453,
+    "referencia": "10670 -> 12573",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 454,
+    "referencia": "10670 -> 12230",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 455,
+    "referencia": "10671 -> 10058",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 456,
+    "referencia": "10671 -> 10098",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 457,
+    "referencia": "10671 -> 10231",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 458,
+    "referencia": "10671 -> 10652",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 459,
+    "referencia": "10671 -> 10716",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 460,
+    "referencia": "10671 -> 11022",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 461,
+    "referencia": "10671 -> 11822",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 462,
+    "referencia": "10671 -> 12057",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 463,
+    "referencia": "10671 -> 10822",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 464,
+    "referencia": "10671 -> 10865",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 465,
+    "referencia": "10671 -> 10841",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 466,
+    "referencia": "10671 -> 11328",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 467,
+    "referencia": "10671 -> 12135",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 468,
+    "referencia": "10671 -> 12777",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 469,
+    "referencia": "10671 -> 12697",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 470,
+    "referencia": "10671 -> 10758",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 471,
+    "referencia": "10671 -> 12742",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 472,
+    "referencia": "10671 -> 12637",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 473,
+    "referencia": "10671 -> 11251",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 474,
+    "referencia": "10671 -> 11538",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 475,
+    "referencia": "10671 -> 11399",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 476,
+    "referencia": "10671 -> 10834",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 477,
+    "referencia": "10671 -> 12162",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 478,
+    "referencia": "10671 -> 12526",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 479,
+    "referencia": "10671 -> 12194",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 480,
+    "referencia": "10677 -> 12744",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 481,
+    "referencia": "10676 -> 10349",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 482,
+    "referencia": "10676 -> 11802",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 483,
+    "referencia": "10676 -> 11803",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 484,
+    "referencia": "10680 -> 12617",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 485,
+    "referencia": "10686 -> 10999",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 486,
+    "referencia": "10687 -> 12585",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 487,
+    "referencia": "10693 -> 10617",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 488,
+    "referencia": "10693 -> 11158",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 489,
+    "referencia": "10693 -> 11327",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 490,
+    "referencia": "10693 -> 10897",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 491,
+    "referencia": "10692 -> 10289",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 492,
+    "referencia": "10692 -> 12862",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 493,
+    "referencia": "10696 -> 10797",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 494,
+    "referencia": "10697 -> 12357",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 495,
+    "referencia": "10698 -> 10744",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 496,
+    "referencia": "10699 -> 10751",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 497,
+    "referencia": "10702 -> 10928",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 498,
+    "referencia": "10651 -> 11246",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 499,
+    "referencia": "10674 -> 11794",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 500,
+    "referencia": "10706 -> 10930",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 501,
+    "referencia": "10712 -> 10351",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 502,
+    "referencia": "10712 -> 11780",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 503,
+    "referencia": "10878 -> 12097",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 504,
+    "referencia": "10878 -> 10953",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 505,
+    "referencia": "10878 -> 11075",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 506,
+    "referencia": "10884 -> 12210",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 507,
+    "referencia": "10886 -> 10481",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 508,
+    "referencia": "10886 -> 10536",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 509,
+    "referencia": "10886 -> 10739",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 510,
+    "referencia": "10886 -> 10920",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 511,
+    "referencia": "10886 -> 12716",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 512,
+    "referencia": "10886 -> 12765",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 513,
+    "referencia": "10887 -> 11236",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 514,
+    "referencia": "10716 -> 11328",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 515,
+    "referencia": "10855 -> 11530",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 516,
+    "referencia": "10855 -> 11707",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 517,
+    "referencia": "10722 -> 12769",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 518,
+    "referencia": "10848 -> 10209",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 519,
+    "referencia": "10850 -> 10319",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 520,
+    "referencia": "10847 -> 11068",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 521,
+    "referencia": "10847 -> 12296",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 522,
+    "referencia": "10847 -> 12451",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 523,
+    "referencia": "10849 -> 13058",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 524,
+    "referencia": "10740 -> 12736",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 525,
+    "referencia": "10741 -> 11494",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 526,
+    "referencia": "10741 -> 12842",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 527,
+    "referencia": "10741 -> 10827",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 528,
+    "referencia": "10742 -> 12333",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 529,
+    "referencia": "10749 -> 11951",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 530,
+    "referencia": "10752 -> 12334",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 531,
+    "referencia": "10752 -> 11217",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 532,
+    "referencia": "11151 -> 11922",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 533,
+    "referencia": "10755 -> 10028",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 534,
+    "referencia": "10754 -> 10046",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 535,
+    "referencia": "10754 -> 10661",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 536,
+    "referencia": "10754 -> 12160",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 537,
+    "referencia": "10760 -> 12421",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 538,
+    "referencia": "10766 -> 10407",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 539,
+    "referencia": "10767 -> 11673",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 540,
+    "referencia": "10774 -> 11656",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 541,
+    "referencia": "10779 -> 11662",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 542,
+    "referencia": "10793 -> 12393",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 543,
+    "referencia": "10802 -> 11692",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 544,
+    "referencia": "10823 -> 10197",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 545,
+    "referencia": "10823 -> 12792",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 546,
+    "referencia": "10823 -> 11777",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 547,
+    "referencia": "10823 -> 12222",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 548,
+    "referencia": "10823 -> 10952",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 549,
+    "referencia": "10823 -> 11759",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 550,
+    "referencia": "10823 -> 12992",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 551,
+    "referencia": "10823 -> 12813",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 552,
+    "referencia": "10813 -> 10619",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 553,
+    "referencia": "10813 -> 12130",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 554,
+    "referencia": "10813 -> 11880",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 555,
+    "referencia": "10814 -> 10180",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 556,
+    "referencia": "10814 -> 10256",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 557,
+    "referencia": "10814 -> 10648",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 558,
+    "referencia": "10814 -> 10772",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 559,
+    "referencia": "10814 -> 11650",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 560,
+    "referencia": "10814 -> 11205",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 561,
+    "referencia": "10814 -> 12284",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 562,
+    "referencia": "10840 -> 10030",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 563,
+    "referencia": "10840 -> 10742",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 564,
+    "referencia": "10840 -> 11323",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 565,
+    "referencia": "10840 -> 12110",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 566,
+    "referencia": "10833 -> 12196",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 567,
+    "referencia": "10835 -> 12179",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 568,
+    "referencia": "10768 -> 10473",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 569,
+    "referencia": "10842 -> 10749",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 570,
+    "referencia": "10805 -> 11543",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 571,
+    "referencia": "10854 -> 10636",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 572,
+    "referencia": "10856 -> 12157",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 573,
+    "referencia": "10861 -> 10069",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 574,
+    "referencia": "10864 -> 10537",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 575,
+    "referencia": "10864 -> 10710",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 576,
+    "referencia": "10864 -> 11178",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 577,
+    "referencia": "10864 -> 12510",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 578,
+    "referencia": "10864 -> 12596",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 579,
+    "referencia": "10864 -> 11594",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 580,
+    "referencia": "10864 -> 12076",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 581,
+    "referencia": "10864 -> 12938",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 582,
+    "referencia": "10864 -> 11311",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 583,
+    "referencia": "10864 -> 11140",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 584,
+    "referencia": "10864 -> 12007",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 585,
+    "referencia": "10864 -> 11626",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 586,
+    "referencia": "10724 -> 12667",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 587,
+    "referencia": "10726 -> 11226",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 588,
+    "referencia": "10727 -> 11762",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 589,
+    "referencia": "10871 -> 11285",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 590,
+    "referencia": "10872 -> 12026",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 591,
+    "referencia": "10873 -> 10590",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 592,
+    "referencia": "10870 -> 10156",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 593,
+    "referencia": "10891 -> 10854",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 594,
+    "referencia": "10889 -> 12776",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 595,
+    "referencia": "10896 -> 10823",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 596,
+    "referencia": "10896 -> 11336",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 597,
+    "referencia": "10896 -> 11776",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 598,
+    "referencia": "10896 -> 12415",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 599,
+    "referencia": "10896 -> 11584",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 600,
+    "referencia": "10924 -> 10882",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 601,
+    "referencia": "10924 -> 11579",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 602,
+    "referencia": "10924 -> 11987",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 603,
+    "referencia": "10924 -> 11386",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 604,
+    "referencia": "10901 -> 12143",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 605,
+    "referencia": "10900 -> 10542",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 606,
+    "referencia": "10900 -> 12788",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 607,
+    "referencia": "10900 -> 12263",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 608,
+    "referencia": "10906 -> 11590",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 609,
+    "referencia": "10905 -> 10077",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 610,
+    "referencia": "10904 -> 10375",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 611,
+    "referencia": "10909 -> 12816",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 612,
+    "referencia": "10912 -> 10011",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 613,
+    "referencia": "10912 -> 10589",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 614,
+    "referencia": "10912 -> 12481",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 615,
+    "referencia": "10915 -> 12107",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 616,
+    "referencia": "11201 -> 10206",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 617,
+    "referencia": "11179 -> 11914",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 618,
+    "referencia": "10918 -> 10179",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 619,
+    "referencia": "10918 -> 10559",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 620,
+    "referencia": "10918 -> 12935",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 621,
+    "referencia": "10719 -> 10127",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 622,
+    "referencia": "10719 -> 10133",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 623,
+    "referencia": "10719 -> 10972",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 624,
+    "referencia": "10719 -> 12105",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 625,
+    "referencia": "10719 -> 12867",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 626,
+    "referencia": "12310 -> 10268",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 627,
+    "referencia": "12317 -> 10572",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 628,
+    "referencia": "12313 -> 10667",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 629,
+    "referencia": "12315 -> 10668",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 630,
+    "referencia": "12315 -> 12770",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 631,
+    "referencia": "12333 -> 10050",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 632,
+    "referencia": "12334 -> 10162",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 633,
+    "referencia": "12335 -> 10746",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 634,
+    "referencia": "12334 -> 11256",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 635,
+    "referencia": "10933 -> 10296",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 636,
+    "referencia": "10933 -> 10311",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 637,
+    "referencia": "10933 -> 10894",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 638,
+    "referencia": "10933 -> 12243",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 639,
+    "referencia": "10933 -> 12993",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 640,
+    "referencia": "10933 -> 12712",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 641,
+    "referencia": "10933 -> 11020",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 642,
+    "referencia": "10937 -> 11978",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 643,
+    "referencia": "10945 -> 12604",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 644,
+    "referencia": "10956 -> 12745",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 645,
+    "referencia": "10962 -> 10644",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 646,
+    "referencia": "10965 -> 10219",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 647,
+    "referencia": "10967 -> 12056",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 648,
+    "referencia": "10969 -> 10719",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 649,
+    "referencia": "10970 -> 12666",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 650,
+    "referencia": "10973 -> 12710",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 651,
+    "referencia": "10974 -> 11675",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 652,
+    "referencia": "10986 -> 10017",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 653,
+    "referencia": "10985 -> 10039",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 654,
+    "referencia": "10985 -> 11717",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 655,
+    "referencia": "10985 -> 11576",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 656,
+    "referencia": "10988 -> 10022",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 657,
+    "referencia": "10988 -> 10347",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 658,
+    "referencia": "10988 -> 11147",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 659,
+    "referencia": "10988 -> 11163",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 660,
+    "referencia": "10988 -> 12569",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 661,
+    "referencia": "10988 -> 12630",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 662,
+    "referencia": "10989 -> 11508",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 663,
+    "referencia": "10990 -> 11407",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 664,
+    "referencia": "10991 -> 12806",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 665,
+    "referencia": "10995 -> 12670",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 666,
+    "referencia": "10998 -> 10337",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 667,
+    "referencia": "10998 -> 12427",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 668,
+    "referencia": "10998 -> 12828",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 669,
+    "referencia": "10999 -> 11222",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 670,
+    "referencia": "10999 -> 11810",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 671,
+    "referencia": "10999 -> 11598",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 672,
+    "referencia": "10999 -> 11811",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 673,
+    "referencia": "11001 -> 10007",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 674,
+    "referencia": "10976 -> 11786",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 675,
+    "referencia": "10976 -> 12679",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 676,
+    "referencia": "11005 -> 11524",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 677,
+    "referencia": "11006 -> 12155",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 678,
+    "referencia": "11006 -> 11051",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 679,
+    "referencia": "11023 -> 11655",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 680,
+    "referencia": "11007 -> 11445",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 681,
+    "referencia": "11009 -> 10968",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 682,
+    "referencia": "11010 -> 11963",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 683,
+    "referencia": "11013 -> 10208",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 684,
+    "referencia": "11017 -> 11304",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 685,
+    "referencia": "11019 -> 12029",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 686,
+    "referencia": "11021 -> 10326",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 687,
+    "referencia": "11022 -> 10098",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 688,
+    "referencia": "11027 -> 12502",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 689,
+    "referencia": "11031 -> 11029",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 690,
+    "referencia": "11032 -> 11514",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 691,
+    "referencia": "11032 -> 11891",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 692,
+    "referencia": "11033 -> 10021",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 693,
+    "referencia": "11033 -> 11867",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 694,
+    "referencia": "11033 -> 11312",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 695,
+    "referencia": "11034 -> 12568",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 696,
+    "referencia": "11035 -> 12912",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 697,
+    "referencia": "11037 -> 11713",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 698,
+    "referencia": "11037 -> 12978",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 699,
+    "referencia": "11037 -> 11457",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 700,
+    "referencia": "11029 -> 10078",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 701,
+    "referencia": "11029 -> 10299",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 702,
+    "referencia": "11029 -> 10300",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 703,
+    "referencia": "11029 -> 10305",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 704,
+    "referencia": "11029 -> 10346",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 705,
+    "referencia": "11029 -> 10649",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 706,
+    "referencia": "11029 -> 13002",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 707,
+    "referencia": "11029 -> 12254",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 708,
+    "referencia": "11029 -> 12260",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 709,
+    "referencia": "11029 -> 12349",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 710,
+    "referencia": "11029 -> 12888",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 711,
+    "referencia": "11048 -> 11486",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 712,
+    "referencia": "11053 -> 10310",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 713,
+    "referencia": "11053 -> 12198",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 714,
+    "referencia": "11053 -> 12408",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 715,
+    "referencia": "11053 -> 11552",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 716,
+    "referencia": "11053 -> 12563",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 717,
+    "referencia": "11053 -> 12287",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 718,
+    "referencia": "11065 -> 12982",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 719,
+    "referencia": "11066 -> 12581",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 720,
+    "referencia": "11080 -> 12887",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 721,
+    "referencia": "11083 -> 11896",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 722,
+    "referencia": "11089 -> 10115",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 723,
+    "referencia": "11090 -> 11427",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 724,
+    "referencia": "11091 -> 12024",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 725,
+    "referencia": "11075 -> 10954",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 726,
+    "referencia": "11074 -> 12065",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 727,
+    "referencia": "11074 -> 11292",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 728,
+    "referencia": "11074 -> 11813",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 729,
+    "referencia": "11095 -> 10413",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 730,
+    "referencia": "11102 -> 10454",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 731,
+    "referencia": "11094 -> 11902",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 732,
+    "referencia": "11105 -> 11126",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 733,
+    "referencia": "11093 -> 11207",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 734,
+    "referencia": "11115 -> 12808",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 735,
+    "referencia": "11117 -> 12603",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 736,
+    "referencia": "11130 -> 10499",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 737,
+    "referencia": "11131 -> 10631",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 738,
+    "referencia": "11142 -> 10200",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 739,
+    "referencia": "11142 -> 11529",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 740,
+    "referencia": "11142 -> 11503",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 741,
+    "referencia": "11142 -> 11368",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 742,
+    "referencia": "11143 -> 11779",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 743,
+    "referencia": "11143 -> 12403",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 744,
+    "referencia": "11143 -> 12781",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 745,
+    "referencia": "11143 -> 12594",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 746,
+    "referencia": "11163 -> 12985",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 747,
+    "referencia": "11166 -> 11179",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 748,
+    "referencia": "11166 -> 11914",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 749,
+    "referencia": "11145 -> 10637",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 750,
+    "referencia": "11145 -> 10907",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 751,
+    "referencia": "11145 -> 11595",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 752,
+    "referencia": "11145 -> 13003",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 753,
+    "referencia": "11150 -> 10740",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 754,
+    "referencia": "11153 -> 10753",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 755,
+    "referencia": "11156 -> 10580",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 756,
+    "referencia": "11156 -> 10781",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 757,
+    "referencia": "11156 -> 10982",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 758,
+    "referencia": "11156 -> 11049",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 759,
+    "referencia": "11156 -> 11055",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 760,
+    "referencia": "11156 -> 11901",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 761,
+    "referencia": "11156 -> 11231",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 762,
+    "referencia": "11156 -> 12711",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 763,
+    "referencia": "11156 -> 12885",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 764,
+    "referencia": "11156 -> 11935",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 765,
+    "referencia": "11156 -> 11708",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 766,
+    "referencia": "11156 -> 11875",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 767,
+    "referencia": "11156 -> 11536",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 768,
+    "referencia": "11156 -> 12430",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 769,
+    "referencia": "11160 -> 10474",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 770,
+    "referencia": "11161 -> 10567",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 771,
+    "referencia": "11172 -> 11174",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 772,
+    "referencia": "11171 -> 10291",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 773,
+    "referencia": "11171 -> 12329",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 774,
+    "referencia": "11171 -> 12330",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 775,
+    "referencia": "11171 -> 11172",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 776,
+    "referencia": "11174 -> 10662",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 777,
+    "referencia": "11174 -> 12329",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 778,
+    "referencia": "11176 -> 12746",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 779,
+    "referencia": "11182 -> 12764",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 780,
+    "referencia": "11187 -> 10341",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 781,
+    "referencia": "11187 -> 10594",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 782,
+    "referencia": "11187 -> 12462",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 783,
+    "referencia": "11187 -> 11512",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 784,
+    "referencia": "11187 -> 12374",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 785,
+    "referencia": "11188 -> 10047",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 786,
+    "referencia": "11188 -> 12461",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 787,
+    "referencia": "11196 -> 10008",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 788,
+    "referencia": "11191 -> 10216",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 789,
+    "referencia": "11190 -> 10378",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 790,
+    "referencia": "11189 -> 10764",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 791,
+    "referencia": "11190 -> 10966",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 792,
+    "referencia": "11195 -> 11522",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 793,
+    "referencia": "11207 -> 12008",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 794,
+    "referencia": "11208 -> 12492",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 795,
+    "referencia": "11208 -> 11883",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 796,
+    "referencia": "11208 -> 11994",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 797,
+    "referencia": "11208 -> 11625",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 798,
+    "referencia": "11208 -> 12073",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 799,
+    "referencia": "11208 -> 11588",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 800,
+    "referencia": "11208 -> 12489",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 801,
+    "referencia": "11208 -> 13015",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 802,
+    "referencia": "11210 -> 10899",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 803,
+    "referencia": "11210 -> 10951",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 804,
+    "referencia": "11210 -> 11987",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 805,
+    "referencia": "11220 -> 12531",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 806,
+    "referencia": "11221 -> 11192",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 807,
+    "referencia": "11221 -> 12733",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 808,
+    "referencia": "11221 -> 12956",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 809,
+    "referencia": "11221 -> 12787",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 810,
+    "referencia": "11224 -> 11589",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 811,
+    "referencia": "11230 -> 11442",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 812,
+    "referencia": "11230 -> 12508",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 813,
+    "referencia": "11229 -> 10196",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 814,
+    "referencia": "11229 -> 12583",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 815,
+    "referencia": "11229 -> 13054",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 816,
+    "referencia": "11229 -> 11274",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 817,
+    "referencia": "11233 -> 12494",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 818,
+    "referencia": "11236 -> 10919",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 819,
+    "referencia": "11236 -> 11079",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 820,
+    "referencia": "11236 -> 11133",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 821,
+    "referencia": "11236 -> 12848",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 822,
+    "referencia": "11236 -> 12297",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 823,
+    "referencia": "11236 -> 11257",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 824,
+    "referencia": "11236 -> 11597",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 825,
+    "referencia": "11236 -> 11303",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 826,
+    "referencia": "11236 -> 12702",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 827,
+    "referencia": "11236 -> 12444",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 828,
+    "referencia": "11238 -> 12747",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 829,
+    "referencia": "11239 -> 12411",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 830,
+    "referencia": "11243 -> 10027",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 831,
+    "referencia": "11242 -> 11198",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 832,
+    "referencia": "11244 -> 10432",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 833,
+    "referencia": "11248 -> 10054",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 834,
+    "referencia": "11248 -> 10864",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 835,
+    "referencia": "11248 -> 12492",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 836,
+    "referencia": "11136 -> 12706",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 837,
+    "referencia": "11136 -> 11229",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 838,
+    "referencia": "11136 -> 12512",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 839,
+    "referencia": "11136 -> 11400",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 840,
+    "referencia": "11137 -> 11360",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 841,
+    "referencia": "11253 -> 12416",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 842,
+    "referencia": "11258 -> 10150",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 843,
+    "referencia": "11261 -> 10532",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 844,
+    "referencia": "11266 -> 11047",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 845,
+    "referencia": "11271 -> 12001",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 846,
+    "referencia": "11273 -> 12927",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 847,
+    "referencia": "11270 -> 12037",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 848,
+    "referencia": "11275 -> 11781",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 849,
+    "referencia": "11278 -> 12225",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 850,
+    "referencia": "11279 -> 12916",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 851,
+    "referencia": "11268 -> 11283",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 852,
+    "referencia": "11281 -> 11235",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 853,
+    "referencia": "11281 -> 11826",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 854,
+    "referencia": "11281 -> 12714",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 855,
+    "referencia": "11285 -> 11966",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 856,
+    "referencia": "10830 -> 12920",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 857,
+    "referencia": "10830 -> 11659",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 858,
+    "referencia": "11290 -> 10896",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 859,
+    "referencia": "11290 -> 12385",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 860,
+    "referencia": "11290 -> 11317",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 861,
+    "referencia": "11291 -> 11876",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 862,
+    "referencia": "11291 -> 12547",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 863,
+    "referencia": "11294 -> 11138",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 864,
+    "referencia": "11294 -> 11493",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 865,
+    "referencia": "11294 -> 11515",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 866,
+    "referencia": "11294 -> 11505",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 867,
+    "referencia": "11298 -> 10501",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 868,
+    "referencia": "11297 -> 12652",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 869,
+    "referencia": "11298 -> 13053",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 870,
+    "referencia": "11299 -> 12288",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 871,
+    "referencia": "11299 -> 12883",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 872,
+    "referencia": "11299 -> 12409",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 873,
+    "referencia": "11299 -> 12145",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 874,
+    "referencia": "11320 -> 12955",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 875,
+    "referencia": "11304 -> 10080",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 876,
+    "referencia": "11304 -> 10471",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 877,
+    "referencia": "11304 -> 10703",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 878,
+    "referencia": "11304 -> 11011",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 879,
+    "referencia": "11304 -> 12147",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 880,
+    "referencia": "11304 -> 12131",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 881,
+    "referencia": "11304 -> 11752",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 882,
+    "referencia": "11304 -> 11582",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 883,
+    "referencia": "11304 -> 11753",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 884,
+    "referencia": "11304 -> 11929",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 885,
+    "referencia": "11304 -> 12791",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 886,
+    "referencia": "11304 -> 12077",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 887,
+    "referencia": "11304 -> 12030",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 888,
+    "referencia": "11307 -> 12943",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 889,
+    "referencia": "11317 -> 10336",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 890,
+    "referencia": "11317 -> 10520",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 891,
+    "referencia": "11317 -> 10651",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 892,
+    "referencia": "11317 -> 10689",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 893,
+    "referencia": "11317 -> 10933",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 894,
+    "referencia": "11317 -> 11797",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 895,
+    "referencia": "11317 -> 12369",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 896,
+    "referencia": "11317 -> 13034",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 897,
+    "referencia": "11317 -> 11804",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 898,
+    "referencia": "11317 -> 11318",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 899,
+    "referencia": "11317 -> 12414",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 900,
+    "referencia": "11317 -> 12951",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 901,
+    "referencia": "11317 -> 12722",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 902,
+    "referencia": "11317 -> 11734",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 903,
+    "referencia": "11317 -> 11694",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 904,
+    "referencia": "11317 -> 12132",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 905,
+    "referencia": "11318 -> 12688",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 906,
+    "referencia": "11318 -> 12830",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 907,
+    "referencia": "11318 -> 11413",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 908,
+    "referencia": "11318 -> 12355",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 909,
+    "referencia": "11324 -> 11847",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 910,
+    "referencia": "11331 -> 12591",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 911,
+    "referencia": "11331 -> 11778",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 912,
+    "referencia": "11331 -> 12161",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 913,
+    "referencia": "11331 -> 13017",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 914,
+    "referencia": "11332 -> 11301",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 915,
+    "referencia": "11332 -> 12044",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 916,
+    "referencia": "11332 -> 12199",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 917,
+    "referencia": "11332 -> 11634",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 918,
+    "referencia": "11361 -> 10174",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 919,
+    "referencia": "11361 -> 11789",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 920,
+    "referencia": "11343 -> 10521",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 921,
+    "referencia": "11343 -> 11254",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 922,
+    "referencia": "11343 -> 12914",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 923,
+    "referencia": "11343 -> 12705",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 924,
+    "referencia": "11346 -> 12493",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 925,
+    "referencia": "11354 -> 11699",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 926,
+    "referencia": "11355 -> 11578",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 927,
+    "referencia": "11355 -> 11679",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 928,
+    "referencia": "11371 -> 10879",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 929,
+    "referencia": "11371 -> 10977",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 930,
+    "referencia": "11371 -> 12391",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 931,
+    "referencia": "11371 -> 12292",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 932,
+    "referencia": "11371 -> 11719",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 933,
+    "referencia": "11371 -> 12483",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 934,
+    "referencia": "11373 -> 11561",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 935,
+    "referencia": "11400 -> 10342",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 936,
+    "referencia": "11400 -> 10562",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 937,
+    "referencia": "11400 -> 12262",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 938,
+    "referencia": "11397 -> 10998",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 939,
+    "referencia": "11397 -> 11865",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 940,
+    "referencia": "11397 -> 12835",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 941,
+    "referencia": "11397 -> 12817",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 942,
+    "referencia": "11397 -> 11863",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 943,
+    "referencia": "11397 -> 11996",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 944,
+    "referencia": "11397 -> 11417",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 945,
+    "referencia": "11378 -> 10750",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 946,
+    "referencia": "11381 -> 12091",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 947,
+    "referencia": "11395 -> 11970",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 948,
+    "referencia": "11383 -> 10112",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 949,
+    "referencia": "11401 -> 10185",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 950,
+    "referencia": "11401 -> 10404",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 951,
+    "referencia": "11401 -> 13042",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 952,
+    "referencia": "11402 -> 10872",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 953,
+    "referencia": "11404 -> 10362",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 954,
+    "referencia": "11407 -> 11243",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 955,
+    "referencia": "11408 -> 12749",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 956,
+    "referencia": "11417 -> 10695",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 957,
+    "referencia": "11417 -> 10832",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 958,
+    "referencia": "11417 -> 11772",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 959,
+    "referencia": "11417 -> 12782",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 960,
+    "referencia": "11377 -> 10369",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 961,
+    "referencia": "11437 -> 10333",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 962,
+    "referencia": "11438 -> 10387",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 963,
+    "referencia": "11437 -> 13043",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 964,
+    "referencia": "11437 -> 12820",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 965,
+    "referencia": "11437 -> 13044",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 966,
+    "referencia": "11419 -> 11885",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 967,
+    "referencia": "11420 -> 12977",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 968,
+    "referencia": "11504 -> 10836",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 969,
+    "referencia": "11423 -> 12878",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 970,
+    "referencia": "11424 -> 10190",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 971,
+    "referencia": "11430 -> 10560",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 972,
+    "referencia": "11434 -> 11713",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 973,
+    "referencia": "11435 -> 10945",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 974,
+    "referencia": "11436 -> 10959",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 975,
+    "referencia": "11436 -> 11096",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 976,
+    "referencia": "11436 -> 11333",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 977,
+    "referencia": "11436 -> 11555",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 978,
+    "referencia": "11436 -> 12665",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 979,
+    "referencia": "11436 -> 11957",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 980,
+    "referencia": "11509 -> 10593",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 981,
+    "referencia": "11509 -> 11761",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 982,
+    "referencia": "11497 -> 10507",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 983,
+    "referencia": "11444 -> 13008",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 984,
+    "referencia": "11444 -> 11637",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 985,
+    "referencia": "11450 -> 12206",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 986,
+    "referencia": "11451 -> 12566",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 987,
+    "referencia": "11455 -> 10214",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 988,
+    "referencia": "11455 -> 11615",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 989,
+    "referencia": "11456 -> 11616",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 990,
+    "referencia": "11470 -> 11464",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 991,
+    "referencia": "11470 -> 12157",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 992,
+    "referencia": "11475 -> 10121",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 993,
+    "referencia": "11475 -> 11477",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 994,
+    "referencia": "11689 -> 13022",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 995,
+    "referencia": "11512 -> 10136",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 996,
+    "referencia": "11512 -> 10581",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 997,
+    "referencia": "11512 -> 12236",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 998,
+    "referencia": "11512 -> 12375",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 999,
+    "referencia": "11512 -> 12242",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1000,
+    "referencia": "11512 -> 12229",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1001,
+    "referencia": "11517 -> 11037",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1002,
+    "referencia": "11524 -> 11340",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1003,
+    "referencia": "11538 -> 11870",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1004,
+    "referencia": "11541 -> 10033",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1005,
+    "referencia": "11541 -> 12111",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1006,
+    "referencia": "11542 -> 12919",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1007,
+    "referencia": "11546 -> 10072",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1008,
+    "referencia": "11544 -> 10359",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1009,
+    "referencia": "11548 -> 10371",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1010,
+    "referencia": "11549 -> 10382",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1011,
+    "referencia": "11544 -> 10761",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1012,
+    "referencia": "11543 -> 10847",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1013,
+    "referencia": "11545 -> 11252",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1014,
+    "referencia": "11544 -> 11403",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1015,
+    "referencia": "11544 -> 12527",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1016,
+    "referencia": "11544 -> 12572",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1017,
+    "referencia": "11544 -> 13020",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1018,
+    "referencia": "11547 -> 11643",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1019,
+    "referencia": "11547 -> 12939",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1020,
+    "referencia": "11550 -> 10040",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1021,
+    "referencia": "11551 -> 12878",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1022,
+    "referencia": "11551 -> 11718",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1023,
+    "referencia": "11553 -> 11324",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1024,
+    "referencia": "11554 -> 11689",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1025,
+    "referencia": "11561 -> 12042",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1026,
+    "referencia": "11572 -> 10042",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1027,
+    "referencia": "11572 -> 10671",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1028,
+    "referencia": "11572 -> 10755",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1029,
+    "referencia": "11572 -> 10808",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1030,
+    "referencia": "11572 -> 12520",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1031,
+    "referencia": "11572 -> 12241",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1032,
+    "referencia": "11572 -> 12370",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1033,
+    "referencia": "11572 -> 12170",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1034,
+    "referencia": "11567 -> 10922",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1035,
+    "referencia": "11566 -> 11724",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1036,
+    "referencia": "11577 -> 10207",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1037,
+    "referencia": "11575 -> 10281",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1038,
+    "referencia": "11575 -> 11510",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1039,
+    "referencia": "11575 -> 12346",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1040,
+    "referencia": "11581 -> 10770",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1041,
+    "referencia": "11581 -> 11203",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1042,
+    "referencia": "11581 -> 13046",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1043,
+    "referencia": "11488 -> 10376",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1044,
+    "referencia": "11487 -> 11456",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1045,
+    "referencia": "11493 -> 11138",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1046,
+    "referencia": "11493 -> 11515",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1047,
+    "referencia": "11493 -> 11505",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1048,
+    "referencia": "11590 -> 10120",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1049,
+    "referencia": "11590 -> 10358",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1050,
+    "referencia": "11590 -> 11687",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1051,
+    "referencia": "11611 -> 11732",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1052,
+    "referencia": "11464 -> 11225",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1053,
+    "referencia": "11464 -> 11422",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1054,
+    "referencia": "11464 -> 12546",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1055,
+    "referencia": "11464 -> 12635",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1056,
+    "referencia": "11464 -> 12153",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1057,
+    "referencia": "11464 -> 12276",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1058,
+    "referencia": "11464 -> 12980",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1059,
+    "referencia": "11464 -> 11899",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1060,
+    "referencia": "11615 -> 10214",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1061,
+    "referencia": "11613 -> 10985",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1062,
+    "referencia": "11616 -> 11542",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1063,
+    "referencia": "11610 -> 11609",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1064,
+    "referencia": "11668 -> 10676",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1065,
+    "referencia": "11668 -> 12551",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1066,
+    "referencia": "11669 -> 10037",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1067,
+    "referencia": "11669 -> 10191",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1068,
+    "referencia": "11669 -> 10688",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1069,
+    "referencia": "11669 -> 10705",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1070,
+    "referencia": "11669 -> 11014",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1071,
+    "referencia": "11669 -> 11129",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1072,
+    "referencia": "11669 -> 11132",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1073,
+    "referencia": "11669 -> 11511",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1074,
+    "referencia": "11669 -> 11622",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1075,
+    "referencia": "11669 -> 12550",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1076,
+    "referencia": "11669 -> 12233",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1077,
+    "referencia": "11669 -> 12864",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1078,
+    "referencia": "11669 -> 12582",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1079,
+    "referencia": "11628 -> 12020",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1080,
+    "referencia": "11629 -> 11156",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1081,
+    "referencia": "11631 -> 12602",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1082,
+    "referencia": "11632 -> 12595",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1083,
+    "referencia": "11645 -> 10578",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1084,
+    "referencia": "11651 -> 10377",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1085,
+    "referencia": "11654 -> 10385",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1086,
+    "referencia": "11460 -> 11308",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1087,
+    "referencia": "11658 -> 11358",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1088,
+    "referencia": "11465 -> 10502",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1089,
+    "referencia": "11466 -> 11477",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1090,
+    "referencia": "11466 -> 12921",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1091,
+    "referencia": "11662 -> 11658",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1092,
+    "referencia": "11662 -> 12748",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1093,
+    "referencia": "11663 -> 10779",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1094,
+    "referencia": "11666 -> 10076",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1095,
+    "referencia": "11664 -> 11425",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1096,
+    "referencia": "11674 -> 10264",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1097,
+    "referencia": "11674 -> 12302",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1098,
+    "referencia": "11673 -> 11703",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1099,
+    "referencia": "11627 -> 10000",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1100,
+    "referencia": "11627 -> 12071",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1101,
+    "referencia": "11627 -> 12092",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1102,
+    "referencia": "11690 -> 10802",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1103,
+    "referencia": "11480 -> 10380",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1104,
+    "referencia": "11480 -> 10381",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1105,
+    "referencia": "11480 -> 11446",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1106,
+    "referencia": "11480 -> 11475",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1107,
+    "referencia": "11480 -> 12048",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1108,
+    "referencia": "11480 -> 12640",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1109,
+    "referencia": "11480 -> 12960",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1110,
+    "referencia": "11481 -> 11487",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1111,
+    "referencia": "11713 -> 11457",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1112,
+    "referencia": "11713 -> 11470",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1113,
+    "referencia": "11713 -> 11649",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1114,
+    "referencia": "11713 -> 12949",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1115,
+    "referencia": "11713 -> 12978",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1116,
+    "referencia": "11715 -> 11489",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1117,
+    "referencia": "11709 -> 11663",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1118,
+    "referencia": "11694 -> 10886",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1119,
+    "referencia": "11692 -> 10891",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1120,
+    "referencia": "11695 -> 11264",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1121,
+    "referencia": "11699 -> 11390",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1122,
+    "referencia": "11701 -> 11395",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1123,
+    "referencia": "11699 -> 11574",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1124,
+    "referencia": "11694 -> 11912",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1125,
+    "referencia": "11699 -> 11922",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1126,
+    "referencia": "11699 -> 11743",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1127,
+    "referencia": "11699 -> 12727",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1128,
+    "referencia": "11699 -> 11704",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1129,
+    "referencia": "11702 -> 12466",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1130,
+    "referencia": "11703 -> 11733",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1131,
+    "referencia": "11718 -> 10118",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1132,
+    "referencia": "11729 -> 11569",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1133,
+    "referencia": "11693 -> 11709",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1134,
+    "referencia": "11608 -> 10713",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1135,
+    "referencia": "11734 -> 10889",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1136,
+    "referencia": "11732 -> 11702",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1137,
+    "referencia": "11733 -> 12724",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1138,
+    "referencia": "11734 -> 12230",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1139,
+    "referencia": "11734 -> 12573",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1140,
+    "referencia": "11734 -> 12321",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1141,
+    "referencia": "11734 -> 12994",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1142,
+    "referencia": "11621 -> 11506",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1143,
+    "referencia": "11621 -> 11766",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1144,
+    "referencia": "11621 -> 11763",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1145,
+    "referencia": "11683 -> 10368",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1146,
+    "referencia": "11680 -> 10707",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1147,
+    "referencia": "11683 -> 10987",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1148,
+    "referencia": "11683 -> 11052",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1149,
+    "referencia": "11676 -> 11981",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1150,
+    "referencia": "11679 -> 12936",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1151,
+    "referencia": "11679 -> 12295",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1152,
+    "referencia": "11683 -> 11832",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1153,
+    "referencia": "11683 -> 12620",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1154,
+    "referencia": "11683 -> 12975",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1155,
+    "referencia": "11683 -> 11738",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1156,
+    "referencia": "11683 -> 12064",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1157,
+    "referencia": "11683 -> 12178",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1158,
+    "referencia": "11785 -> 10222",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1159,
+    "referencia": "11786 -> 12664",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1160,
+    "referencia": "11787 -> 11797",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1161,
+    "referencia": "11787 -> 12369",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1162,
+    "referencia": "11788 -> 10771",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1163,
+    "referencia": "11791 -> 12309",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1164,
+    "referencia": "11792 -> 11345",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1165,
+    "referencia": "11792 -> 11730",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1166,
+    "referencia": "11792 -> 13033",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1167,
+    "referencia": "11792 -> 12101",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1168,
+    "referencia": "11792 -> 12836",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1169,
+    "referencia": "11793 -> 12191",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1170,
+    "referencia": "11804 -> 10976",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1171,
+    "referencia": "11804 -> 11627",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1172,
+    "referencia": "11804 -> 11773",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1173,
+    "referencia": "11804 -> 11986",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1174,
+    "referencia": "11805 -> 11952",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1175,
+    "referencia": "11806 -> 11953",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1176,
+    "referencia": "11797 -> 10689",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1177,
+    "referencia": "11797 -> 11318",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1178,
+    "referencia": "11797 -> 11734",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1179,
+    "referencia": "11797 -> 11804",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1180,
+    "referencia": "11797 -> 12414",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1181,
+    "referencia": "11797 -> 12951",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1182,
+    "referencia": "11797 -> 12722",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1183,
+    "referencia": "11807 -> 12671",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1184,
+    "referencia": "11812 -> 10909",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1185,
+    "referencia": "11814 -> 11216",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1186,
+    "referencia": "11814 -> 11219",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1187,
+    "referencia": "11813 -> 10496",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1188,
+    "referencia": "11813 -> 10663",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1189,
+    "referencia": "11813 -> 10664",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1190,
+    "referencia": "11813 -> 12086",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1191,
+    "referencia": "11822 -> 10058",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1192,
+    "referencia": "11827 -> 10010",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1193,
+    "referencia": "11824 -> 10036",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1194,
+    "referencia": "11830 -> 10065",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1195,
+    "referencia": "11827 -> 10155",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1196,
+    "referencia": "11824 -> 10364",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1197,
+    "referencia": "11827 -> 10423",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1198,
+    "referencia": "11827 -> 10963",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1199,
+    "referencia": "11828 -> 11041",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1200,
+    "referencia": "11827 -> 11767",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1201,
+    "referencia": "11824 -> 12396",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1202,
+    "referencia": "11824 -> 12589",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1203,
+    "referencia": "11824 -> 13049",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1204,
+    "referencia": "11825 -> 12558",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1205,
+    "referencia": "11825 -> 12484",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1206,
+    "referencia": "11825 -> 12819",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1207,
+    "referencia": "11825 -> 12655",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1208,
+    "referencia": "11826 -> 11860",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1209,
+    "referencia": "11826 -> 12299",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1210,
+    "referencia": "11826 -> 12649",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1211,
+    "referencia": "11827 -> 12113",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1212,
+    "referencia": "11827 -> 13061",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1213,
+    "referencia": "11827 -> 12061",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1214,
+    "referencia": "11827 -> 12922",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1215,
+    "referencia": "11827 -> 12164",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1216,
+    "referencia": "11829 -> 12639",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1217,
+    "referencia": "11870 -> 12396",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1218,
+    "referencia": "11868 -> 11402",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1219,
+    "referencia": "11869 -> 12643",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1220,
+    "referencia": "11842 -> 10389",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1221,
+    "referencia": "11847 -> 11774",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1222,
+    "referencia": "11850 -> 12989",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1223,
+    "referencia": "11851 -> 12981",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1224,
+    "referencia": "11852 -> 12168",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1225,
+    "referencia": "11872 -> 10849",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1226,
+    "referencia": "11855 -> 12114",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1227,
+    "referencia": "11878 -> 10745",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1228,
+    "referencia": "11878 -> 11768",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1229,
+    "referencia": "11878 -> 11807",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1230,
+    "referencia": "11879 -> 12511",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1231,
+    "referencia": "11880 -> 12433",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1232,
+    "referencia": "11885 -> 10436",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1233,
+    "referencia": "11893 -> 12265",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1234,
+    "referencia": "11892 -> 10570",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1235,
+    "referencia": "11902 -> 10004",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1236,
+    "referencia": "11914 -> 10236",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1237,
+    "referencia": "11912 -> 10339",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1238,
+    "referencia": "11913 -> 10974",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1239,
+    "referencia": "11912 -> 11860",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1240,
+    "referencia": "11914 -> 12024",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1241,
+    "referencia": "11917 -> 12450",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1242,
+    "referencia": "11881 -> 10605",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1243,
+    "referencia": "11881 -> 10656",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1244,
+    "referencia": "11881 -> 10903",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1245,
+    "referencia": "11881 -> 11154",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1246,
+    "referencia": "11859 -> 10980",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1247,
+    "referencia": "11860 -> 10665",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1248,
+    "referencia": "11860 -> 10988",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1249,
+    "referencia": "11860 -> 11033",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1250,
+    "referencia": "11860 -> 12299",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1251,
+    "referencia": "11860 -> 12649",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1252,
+    "referencia": "11922 -> 11390",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1253,
+    "referencia": "11922 -> 11574",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1254,
+    "referencia": "11922 -> 11704",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1255,
+    "referencia": "11922 -> 11743",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1256,
+    "referencia": "11925 -> 11919",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1257,
+    "referencia": "11922 -> 12727",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1258,
+    "referencia": "11942 -> 11102",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1259,
+    "referencia": "11936 -> 11497",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1260,
+    "referencia": "11942 -> 12619",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1261,
+    "referencia": "11943 -> 12918",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1262,
+    "referencia": "11944 -> 11979",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1263,
+    "referencia": "11952 -> 11151",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1264,
+    "referencia": "11953 -> 11690",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1265,
+    "referencia": "11946 -> 11701",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1266,
+    "referencia": "11947 -> 11855",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1267,
+    "referencia": "11930 -> 11963",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1268,
+    "referencia": "12026 -> 11793",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1269,
+    "referencia": "11951 -> 11354",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1270,
+    "referencia": "11933 -> 12644",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1271,
+    "referencia": "11962 -> 10680",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1272,
+    "referencia": "11981 -> 12036",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1273,
+    "referencia": "11966 -> 12025",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1274,
+    "referencia": "11965 -> 10900",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1275,
+    "referencia": "11974 -> 10767",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1276,
+    "referencia": "11970 -> 11805",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1277,
+    "referencia": "11971 -> 12167",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1278,
+    "referencia": "11972 -> 12268",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1279,
+    "referencia": "11978 -> 12283",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1280,
+    "referencia": "11979 -> 11974",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1281,
+    "referencia": "11980 -> 12234",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1282,
+    "referencia": "11985 -> 10198",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1283,
+    "referencia": "11986 -> 11343",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1284,
+    "referencia": "11986 -> 11878",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1285,
+    "referencia": "11986 -> 12099",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1286,
+    "referencia": "11987 -> 10899",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1287,
+    "referencia": "11987 -> 10951",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1288,
+    "referencia": "11987 -> 11294",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1289,
+    "referencia": "11987 -> 12523",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1290,
+    "referencia": "11987 -> 12072",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1291,
+    "referencia": "11998 -> 10531",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1292,
+    "referencia": "12000 -> 12306",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1293,
+    "referencia": "12001 -> 12010",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1294,
+    "referencia": "12002 -> 10530",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1295,
+    "referencia": "11997 -> 10731",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1296,
+    "referencia": "11997 -> 10817",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1297,
+    "referencia": "11997 -> 11416",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1298,
+    "referencia": "11997 -> 11433",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1299,
+    "referencia": "11997 -> 11458",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1300,
+    "referencia": "11997 -> 12940",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1301,
+    "referencia": "11997 -> 12954",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1302,
+    "referencia": "11993 -> 11143",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1303,
+    "referencia": "12024 -> 10236",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1304,
+    "referencia": "12004 -> 10366",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1305,
+    "referencia": "12015 -> 10666",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1306,
+    "referencia": "12010 -> 11377",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1307,
+    "referencia": "12008 -> 12441",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1308,
+    "referencia": "12020 -> 12442",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1309,
+    "referencia": "12025 -> 11792",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1310,
+    "referencia": "12027 -> 11930",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1311,
+    "referencia": "12031 -> 12078",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1312,
+    "referencia": "12038 -> 11934",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1313,
+    "referencia": "12051 -> 12515",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1314,
+    "referencia": "12057 -> 12309",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1315,
+    "referencia": "12053 -> 10062",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1316,
+    "referencia": "12036 -> 10119",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1317,
+    "referencia": "12052 -> 11942",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1318,
+    "referencia": "12036 -> 11975",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1319,
+    "referencia": "12034 -> 12381",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1320,
+    "referencia": "12036 -> 12347",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1321,
+    "referencia": "12036 -> 12771",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1322,
+    "referencia": "12061 -> 12662",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1323,
+    "referencia": "12058 -> 12873",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1324,
+    "referencia": "12059 -> 10016",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1325,
+    "referencia": "12059 -> 10737",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1326,
+    "referencia": "12059 -> 10877",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1327,
+    "referencia": "12059 -> 10881",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1328,
+    "referencia": "12059 -> 11162",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1329,
+    "referencia": "12042 -> 10990",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1330,
+    "referencia": "12040 -> 12482",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1331,
+    "referencia": "12043 -> 12661",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1332,
+    "referencia": "12047 -> 12226",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1333,
+    "referencia": "12049 -> 12944",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1334,
+    "referencia": "12065 -> 10543",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1335,
+    "referencia": "12065 -> 10585",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1336,
+    "referencia": "12065 -> 10618",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1337,
+    "referencia": "12065 -> 11135",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1338,
+    "referencia": "12065 -> 11249",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1339,
+    "referencia": "12065 -> 11600",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1340,
+    "referencia": "12065 -> 11756",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1341,
+    "referencia": "12065 -> 12127",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1342,
+    "referencia": "12065 -> 12341",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1343,
+    "referencia": "12078 -> 11035",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1344,
+    "referencia": "12083 -> 10253",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1345,
+    "referencia": "12083 -> 10598",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1346,
+    "referencia": "12083 -> 10604",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1347,
+    "referencia": "12083 -> 11800",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1348,
+    "referencia": "12083 -> 11818",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1349,
+    "referencia": "12083 -> 12133",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1350,
+    "referencia": "12083 -> 12270",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1351,
+    "referencia": "12092 -> 10793",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1352,
+    "referencia": "12092 -> 10973",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1353,
+    "referencia": "12092 -> 13046",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1354,
+    "referencia": "12093 -> 10168",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1355,
+    "referencia": "12093 -> 10170",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1356,
+    "referencia": "12094 -> 11801",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1357,
+    "referencia": "12096 -> 11388",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1358,
+    "referencia": "12096 -> 11660",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1359,
+    "referencia": "12095 -> 12893",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1360,
+    "referencia": "12098 -> 10563",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1361,
+    "referencia": "12099 -> 10715",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1362,
+    "referencia": "12099 -> 11526",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1363,
+    "referencia": "12099 -> 11879",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1364,
+    "referencia": "12102 -> 12742",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1365,
+    "referencia": "12102 -> 12396",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1366,
+    "referencia": "12106 -> 10175",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1367,
+    "referencia": "12106 -> 11002",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1368,
+    "referencia": "12106 -> 11164",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1369,
+    "referencia": "12106 -> 12794",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1370,
+    "referencia": "12128 -> 12445",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1371,
+    "referencia": "12124 -> 10805",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1372,
+    "referencia": "12150 -> 10494",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1373,
+    "referencia": "12112 -> 10278",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1374,
+    "referencia": "12112 -> 12464",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1375,
+    "referencia": "12132 -> 11000",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1376,
+    "referencia": "12132 -> 11376",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1377,
+    "referencia": "12132 -> 11591",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1378,
+    "referencia": "12132 -> 12657",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1379,
+    "referencia": "12114 -> 10901",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1380,
+    "referencia": "12127 -> 10543",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1381,
+    "referencia": "12127 -> 10585",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1382,
+    "referencia": "12127 -> 10618",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1383,
+    "referencia": "12127 -> 10938",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1384,
+    "referencia": "12127 -> 11135",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1385,
+    "referencia": "12127 -> 11249",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1386,
+    "referencia": "12127 -> 11600",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1387,
+    "referencia": "12127 -> 11756",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1388,
+    "referencia": "12127 -> 11823",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1389,
+    "referencia": "12126 -> 12795",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1390,
+    "referencia": "12127 -> 12417",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1391,
+    "referencia": "12127 -> 12799",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1392,
+    "referencia": "12127 -> 12786",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1393,
+    "referencia": "12127 -> 12341",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1394,
+    "referencia": "12136 -> 10374",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1395,
+    "referencia": "12137 -> 11265",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1396,
+    "referencia": "12135 -> 11944",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1397,
+    "referencia": "12136 -> 12909",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1398,
+    "referencia": "12138 -> 12895",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1399,
+    "referencia": "12143 -> 10239",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1400,
+    "referencia": "12120 -> 10024",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1401,
+    "referencia": "12119 -> 11071",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1402,
+    "referencia": "12120 -> 13007",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1403,
+    "referencia": "12121 -> 12704",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1404,
+    "referencia": "12144 -> 10411",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1405,
+    "referencia": "12144 -> 10814",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1406,
+    "referencia": "12144 -> 11180",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1407,
+    "referencia": "12148 -> 11541",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1408,
+    "referencia": "12148 -> 13005",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1409,
+    "referencia": "12164 -> 10056",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1410,
+    "referencia": "12167 -> 12439",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1411,
+    "referencia": "12168 -> 10467",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1412,
+    "referencia": "12168 -> 12477",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1413,
+    "referencia": "12172 -> 12606",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1414,
+    "referencia": "12179 -> 11305",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1415,
+    "referencia": "12182 -> 11492",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1416,
+    "referencia": "12157 -> 11464",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1417,
+    "referencia": "12188 -> 11481",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1418,
+    "referencia": "12130 -> 10619",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1419,
+    "referencia": "12130 -> 11880",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1420,
+    "referencia": "12196 -> 11710",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1421,
+    "referencia": "12191 -> 11028",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1422,
+    "referencia": "12191 -> 11397",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1423,
+    "referencia": "12191 -> 12593",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1424,
+    "referencia": "12203 -> 11310",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1425,
+    "referencia": "12213 -> 10383",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1426,
+    "referencia": "12210 -> 11488",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1427,
+    "referencia": "12209 -> 11572",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1428,
+    "referencia": "12215 -> 12246",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1429,
+    "referencia": "12216 -> 10379",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1430,
+    "referencia": "12223 -> 10113",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1431,
+    "referencia": "12225 -> 10226",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1432,
+    "referencia": "12229 -> 11355",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1433,
+    "referencia": "12229 -> 12521",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1434,
+    "referencia": "11222 -> 11810",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1435,
+    "referencia": "11222 -> 11598",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1436,
+    "referencia": "11222 -> 11811",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1437,
+    "referencia": "12240 -> 11120",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1438,
+    "referencia": "12240 -> 11980",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1439,
+    "referencia": "12251 -> 10754",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1440,
+    "referencia": "12256 -> 10843",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1441,
+    "referencia": "12258 -> 12278",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1442,
+    "referencia": "12261 -> 11479",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1443,
+    "referencia": "12264 -> 11468",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1444,
+    "referencia": "12269 -> 10961",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1445,
+    "referencia": "12265 -> 12973",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1446,
+    "referencia": "12248 -> 11108",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1447,
+    "referencia": "12247 -> 11564",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1448,
+    "referencia": "12247 -> 11603",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1449,
+    "referencia": "12274 -> 10947",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1450,
+    "referencia": "12280 -> 11628",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1451,
+    "referencia": "12277 -> 11638",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1452,
+    "referencia": "12275 -> 12949",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1453,
+    "referencia": "12276 -> 13006",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1454,
+    "referencia": "12276 -> 12668",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1455,
+    "referencia": "12286 -> 11546",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1456,
+    "referencia": "12291 -> 12413",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1457,
+    "referencia": "12294 -> 12227",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1458,
+    "referencia": "12307 -> 11642",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1459,
+    "referencia": "12351 -> 10334",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1460,
+    "referencia": "12360 -> 10669",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1461,
+    "referencia": "12357 -> 12831",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1462,
+    "referencia": "12321 -> 11036",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1463,
+    "referencia": "12321 -> 11187",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1464,
+    "referencia": "11751 -> 11648",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1465,
+    "referencia": "11751 -> 11685",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1466,
+    "referencia": "10609 -> 11965",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1467,
+    "referencia": "10610 -> 10927",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1468,
+    "referencia": "11756 -> 10287",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1469,
+    "referencia": "11758 -> 11098",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1470,
+    "referencia": "11761 -> 12240",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1471,
+    "referencia": "11761 -> 12473",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1472,
+    "referencia": "11765 -> 11295",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1473,
+    "referencia": "11765 -> 11668",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1474,
+    "referencia": "11765 -> 12059",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1475,
+    "referencia": "11765 -> 11961",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1476,
+    "referencia": "11765 -> 13039",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1477,
+    "referencia": "11765 -> 12707",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1478,
+    "referencia": "10619 -> 12238",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1479,
+    "referencia": "11768 -> 11513",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1480,
+    "referencia": "11767 -> 12457",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1481,
+    "referencia": "11770 -> 12678",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1482,
+    "referencia": "11771 -> 11436",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1483,
+    "referencia": "10621 -> 10782",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1484,
+    "referencia": "12368 -> 10575",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1485,
+    "referencia": "12363 -> 10675",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1486,
+    "referencia": "12363 -> 12549",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1487,
+    "referencia": "12380 -> 12252",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1488,
+    "referencia": "12369 -> 10520",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1489,
+    "referencia": "12369 -> 11694",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1490,
+    "referencia": "12393 -> 11554",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1491,
+    "referencia": "12381 -> 10422",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1492,
+    "referencia": "12382 -> 11361",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1493,
+    "referencia": "12385 -> 10896",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1494,
+    "referencia": "12385 -> 11317",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1495,
+    "referencia": "12389 -> 10609",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1496,
+    "referencia": "12389 -> 12709",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1497,
+    "referencia": "12387 -> 11670",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1498,
+    "referencia": "12388 -> 11888",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1499,
+    "referencia": "12404 -> 12282",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1500,
+    "referencia": "12394 -> 11012",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1501,
+    "referencia": "12403 -> 12522",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1502,
+    "referencia": "12412 -> 12789",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1503,
+    "referencia": "12422 -> 11611",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1504,
+    "referencia": "12415 -> 12084",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1505,
+    "referencia": "12415 -> 12123",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1506,
+    "referencia": "12415 -> 12995",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1507,
+    "referencia": "12415 -> 12517",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1508,
+    "referencia": "12416 -> 12636",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1509,
+    "referencia": "12417 -> 10938",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1510,
+    "referencia": "12417 -> 11823",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1511,
+    "referencia": "12417 -> 12799",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1512,
+    "referencia": "12417 -> 12786",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1513,
+    "referencia": "12413 -> 12480",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1514,
+    "referencia": "12424 -> 11330",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1515,
+    "referencia": "12425 -> 10430",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1516,
+    "referencia": "12425 -> 12386",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1517,
+    "referencia": "12428 -> 10309",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1518,
+    "referencia": "12428 -> 11982",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1519,
+    "referencia": "12428 -> 12457",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1520,
+    "referencia": "12396 -> 10036",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1521,
+    "referencia": "12396 -> 10364",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1522,
+    "referencia": "12396 -> 11587",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1523,
+    "referencia": "12396 -> 12930",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1524,
+    "referencia": "12396 -> 13049",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1525,
+    "referencia": "12396 -> 12589",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1526,
+    "referencia": "12396 -> 12509",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1527,
+    "referencia": "12433 -> 12209",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1528,
+    "referencia": "12374 -> 10227",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1529,
+    "referencia": "12375 -> 10721",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1530,
+    "referencia": "12375 -> 11392",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1531,
+    "referencia": "12375 -> 11856",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1532,
+    "referencia": "12414 -> 10601",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1533,
+    "referencia": "12414 -> 11070",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1534,
+    "referencia": "12414 -> 11186",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1535,
+    "referencia": "12414 -> 12251",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1536,
+    "referencia": "12492 -> 10054",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1537,
+    "referencia": "12492 -> 10864",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1538,
+    "referencia": "12492 -> 11588",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1539,
+    "referencia": "12492 -> 11625",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1540,
+    "referencia": "12492 -> 11883",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1541,
+    "referencia": "12492 -> 11994",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1542,
+    "referencia": "12492 -> 12073",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1543,
+    "referencia": "12492 -> 12489",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1544,
+    "referencia": "12492 -> 13015",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1545,
+    "referencia": "12437 -> 10064",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1546,
+    "referencia": "12532 -> 10831",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1547,
+    "referencia": "12529 -> 10140",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1548,
+    "referencia": "12529 -> 10736",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1549,
+    "referencia": "12529 -> 10967",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1550,
+    "referencia": "12530 -> 11341",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1551,
+    "referencia": "12491 -> 11678",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1552,
+    "referencia": "12439 -> 13056",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1553,
+    "referencia": "12445 -> 10575",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1554,
+    "referencia": "12742 -> 10472",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1555,
+    "referencia": "12742 -> 12396",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1556,
+    "referencia": "12742 -> 12780",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1557,
+    "referencia": "12447 -> 13040",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1558,
+    "referencia": "12503 -> 11038",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1559,
+    "referencia": "12497 -> 11190",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1560,
+    "referencia": "12499 -> 11454",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1561,
+    "referencia": "12495 -> 11504",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1562,
+    "referencia": "12504 -> 11853",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1563,
+    "referencia": "12498 -> 11956",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1564,
+    "referencia": "12496 -> 12031",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1565,
+    "referencia": "12521 -> 10052",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1566,
+    "referencia": "12522 -> 11918",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1567,
+    "referencia": "12521 -> 12112",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1568,
+    "referencia": "12512 -> 10125",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1569,
+    "referencia": "12512 -> 10288",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1570,
+    "referencia": "12511 -> 10445",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1571,
+    "referencia": "12512 -> 11491",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1572,
+    "referencia": "12512 -> 12429",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1573,
+    "referencia": "12451 -> 10012",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1574,
+    "referencia": "12451 -> 11629",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1575,
+    "referencia": "12520 -> 11671",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1576,
+    "referencia": "12454 -> 11290",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1577,
+    "referencia": "12537 -> 10128",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1578,
+    "referencia": "12540 -> 10009",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1579,
+    "referencia": "12540 -> 10271",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1580,
+    "referencia": "12540 -> 10730",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1581,
+    "referencia": "12540 -> 10785",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1582,
+    "referencia": "12540 -> 11039",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1583,
+    "referencia": "12540 -> 11054",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1584,
+    "referencia": "12540 -> 11141",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1585,
+    "referencia": "12540 -> 11280",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1586,
+    "referencia": "12540 -> 11313",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1587,
+    "referencia": "12540 -> 12298",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1588,
+    "referencia": "12540 -> 13019",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1589,
+    "referencia": "12457 -> 10044",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1590,
+    "referencia": "12457 -> 10309",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1591,
+    "referencia": "12543 -> 10848",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1592,
+    "referencia": "12457 -> 11293",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1593,
+    "referencia": "12457 -> 11676",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1594,
+    "referencia": "12457 -> 11884",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1595,
+    "referencia": "12457 -> 11982",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1596,
+    "referencia": "12457 -> 11983",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1597,
+    "referencia": "12457 -> 12057",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1598,
+    "referencia": "12542 -> 12496",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1599,
+    "referencia": "12544 -> 10126",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1600,
+    "referencia": "12544 -> 10804",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1601,
+    "referencia": "12563 -> 12600",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1602,
+    "referencia": "12566 -> 12616",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1603,
+    "referencia": "12571 -> 10845",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1604,
+    "referencia": "12643 -> 10205",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1605,
+    "referencia": "12636 -> 12009",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1606,
+    "referencia": "12462 -> 11379",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1607,
+    "referencia": "12463 -> 10248",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1608,
+    "referencia": "12463 -> 10692",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1609,
+    "referencia": "12463 -> 10693",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1610,
+    "referencia": "12463 -> 10918",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1611,
+    "referencia": "12463 -> 11814",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1612,
+    "referencia": "12463 -> 13014",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1613,
+    "referencia": "12463 -> 12701",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1614,
+    "referencia": "12463 -> 12813",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1615,
+    "referencia": "12576 -> 11059",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1616,
+    "referencia": "12581 -> 11288",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1617,
+    "referencia": "12580 -> 11731",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1618,
+    "referencia": "12578 -> 12182",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1619,
+    "referencia": "12584 -> 10132",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1620,
+    "referencia": "12591 -> 11363",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1621,
+    "referencia": "12438 -> 10709",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1622,
+    "referencia": "12573 -> 10890",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1623,
+    "referencia": "12573 -> 11617",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1624,
+    "referencia": "12573 -> 11667",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1625,
+    "referencia": "12573 -> 11784",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1626,
+    "referencia": "12573 -> 12455",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1627,
+    "referencia": "12593 -> 10286",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1628,
+    "referencia": "12593 -> 10312",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1629,
+    "referencia": "12593 -> 10348",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1630,
+    "referencia": "12593 -> 10729",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1631,
+    "referencia": "12593 -> 11817",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1632,
+    "referencia": "12598 -> 10131",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1633,
+    "referencia": "12598 -> 11619",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1634,
+    "referencia": "12600 -> 10458",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1635,
+    "referencia": "12624 -> 10681",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1636,
+    "referencia": "12607 -> 10807",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1637,
+    "referencia": "12607 -> 10869",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1638,
+    "referencia": "12602 -> 10995",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1639,
+    "referencia": "12600 -> 11124",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1640,
+    "referencia": "12600 -> 11267",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1641,
+    "referencia": "12619 -> 11683",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1642,
+    "referencia": "12600 -> 12144",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1643,
+    "referencia": "12604 -> 12201",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1644,
+    "referencia": "12607 -> 12212",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1645,
+    "referencia": "12607 -> 12239",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1646,
+    "referencia": "12607 -> 12405",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1647,
+    "referencia": "12607 -> 12465",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1648,
+    "referencia": "12600 -> 12533",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1649,
+    "referencia": "12601 -> 12684",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1650,
+    "referencia": "12622 -> 12858",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1651,
+    "referencia": "12466 -> 11947",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1652,
+    "referencia": "12630 -> 10129",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1653,
+    "referencia": "12630 -> 10267",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1654,
+    "referencia": "12630 -> 11808",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1655,
+    "referencia": "12630 -> 12570",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1656,
+    "referencia": "12595 -> 10394",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1657,
+    "referencia": "12594 -> 12372",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1658,
+    "referencia": "12467 -> 10104",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1659,
+    "referencia": "12467 -> 10895",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1660,
+    "referencia": "12467 -> 12538",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1661,
+    "referencia": "12468 -> 11736",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1662,
+    "referencia": "12471 -> 10925",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1663,
+    "referencia": "12473 -> 11602",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1664,
+    "referencia": "12471 -> 11693",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1665,
+    "referencia": "12474 -> 11715",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1666,
+    "referencia": "12649 -> 12373",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1667,
+    "referencia": "12649 -> 12841",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1668,
+    "referencia": "12480 -> 12126",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1669,
+    "referencia": "12652 -> 10165",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1670,
+    "referencia": "12481 -> 10873",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1671,
+    "referencia": "12691 -> 13048",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1672,
+    "referencia": "12693 -> 11757",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1673,
+    "referencia": "12656 -> 10415",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1674,
+    "referencia": "12658 -> 12972",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1675,
+    "referencia": "12663 -> 12894",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1676,
+    "referencia": "12665 -> 10221",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1677,
+    "referencia": "12679 -> 10538",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1678,
+    "referencia": "12665 -> 11319",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1679,
+    "referencia": "12679 -> 11362",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1680,
+    "referencia": "12678 -> 11381",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1681,
+    "referencia": "12665 -> 11484",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1682,
+    "referencia": "12679 -> 11586",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1683,
+    "referencia": "12665 -> 11606",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1684,
+    "referencia": "12670 -> 12034",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1685,
+    "referencia": "12665 -> 12173",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1686,
+    "referencia": "12665 -> 12308",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1687,
+    "referencia": "12665 -> 12436",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1688,
+    "referencia": "12665 -> 12607",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1689,
+    "referencia": "12664 -> 13037",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1690,
+    "referencia": "12671 -> 12866",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1691,
+    "referencia": "12679 -> 13050",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1692,
+    "referencia": "12661 -> 10527",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1693,
+    "referencia": "12660 -> 11021",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1694,
+    "referencia": "12722 -> 11351",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1695,
+    "referencia": "12722 -> 11391",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1696,
+    "referencia": "12722 -> 11507",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1697,
+    "referencia": "12724 -> 11806",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1698,
+    "referencia": "12722 -> 12219",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1699,
+    "referencia": "12722 -> 12542",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1700,
+    "referencia": "12722 -> 12999",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1701,
+    "referencia": "12681 -> 10071",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1702,
+    "referencia": "12681 -> 10526",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1703,
+    "referencia": "12681 -> 10784",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1704,
+    "referencia": "12681 -> 10791",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1705,
+    "referencia": "12681 -> 11384",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1706,
+    "referencia": "12681 -> 13018",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1707,
+    "referencia": "12681 -> 12905",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1708,
+    "referencia": "12681 -> 12683",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1709,
+    "referencia": "12681 -> 13035",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1710,
+    "referencia": "12682 -> 10232",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1711,
+    "referencia": "12682 -> 10500",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1712,
+    "referencia": "12682 -> 12426",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1713,
+    "referencia": "12682 -> 12811",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1714,
+    "referencia": "12684 -> 11424",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1715,
+    "referencia": "12685 -> 11431",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1716,
+    "referencia": "12685 -> 11647",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1717,
+    "referencia": "12687 -> 11483",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1718,
+    "referencia": "12729 -> 10186",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1719,
+    "referencia": "12729 -> 12431",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1720,
+    "referencia": "12730 -> 11742",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1721,
+    "referencia": "12736 -> 12495",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1722,
+    "referencia": "12739 -> 10968",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1723,
+    "referencia": "12696 -> 10088",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1724,
+    "referencia": "12701 -> 10195",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1725,
+    "referencia": "12701 -> 10704",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1726,
+    "referencia": "12701 -> 11911",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1727,
+    "referencia": "12701 -> 12228",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1728,
+    "referencia": "12702 -> 12382",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1729,
+    "referencia": "12701 -> 12645",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1730,
+    "referencia": "12741 -> 10936",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1731,
+    "referencia": "12991 -> 11714",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1732,
+    "referencia": "12710 -> 11439",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1733,
+    "referencia": "12759 -> 10935",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1734,
+    "referencia": "12716 -> 10533",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1735,
+    "referencia": "12716 -> 10892",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1736,
+    "referencia": "12708 -> 10670",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1737,
+    "referencia": "12766 -> 11785",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1738,
+    "referencia": "12768 -> 10722",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1739,
+    "referencia": "12767 -> 12852",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1740,
+    "referencia": "12769 -> 12896",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1741,
+    "referencia": "12764 -> 10497",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1742,
+    "referencia": "12773 -> 11822",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1743,
+    "referencia": "12778 -> 11824",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1744,
+    "referencia": "12776 -> 12321",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1745,
+    "referencia": "12776 -> 12994",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1746,
+    "referencia": "12778 -> 12854",
+    "texto_pt": "casado com"
+  },
+  {
+    "id": 1747,
+    "referencia": "12779 -> 12472",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1748,
+    "referencia": "12789 -> 12766",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1749,
+    "referencia": "12795 -> 10057",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1750,
+    "referencia": "12795 -> 11074",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1751,
+    "referencia": "12795 -> 12127",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1752,
+    "referencia": "12795 -> 12454",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1753,
+    "referencia": "12809 -> 11365",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1754,
+    "referencia": "12808 -> 12494",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1755,
+    "referencia": "12812 -> 10463",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1756,
+    "referencia": "12813 -> 10197",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1757,
+    "referencia": "12825 -> 11657",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1758,
+    "referencia": "12829 -> 11688",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1759,
+    "referencia": "12830 -> 11375",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1760,
+    "referencia": "12830 -> 11531",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1761,
+    "referencia": "12830 -> 11599",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1762,
+    "referencia": "12830 -> 12410",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1763,
+    "referencia": "12830 -> 12634",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1764,
+    "referencia": "12830 -> 12871",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1765,
+    "referencia": "12843 -> 10283",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1766,
+    "referencia": "12843 -> 11067",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1767,
+    "referencia": "12843 -> 12418",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1768,
+    "referencia": "12841 -> 10485",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1769,
+    "referencia": "12846 -> 10821",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1770,
+    "referencia": "12848 -> 10546",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1771,
+    "referencia": "12849 -> 10957",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1772,
+    "referencia": "12855 -> 11988",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1773,
+    "referencia": "12852 -> 10393",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1774,
+    "referencia": "12854 -> 11824",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1775,
+    "referencia": "12863 -> 12250",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1776,
+    "referencia": "12873 -> 10728",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1777,
+    "referencia": "12871 -> 11332",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1778,
+    "referencia": "12870 -> 13000",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1779,
+    "referencia": "12881 -> 10357",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1780,
+    "referencia": "12879 -> 11472",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1781,
+    "referencia": "12878 -> 11718",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1782,
+    "referencia": "12882 -> 10844",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1783,
+    "referencia": "12882 -> 11320",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1784,
+    "referencia": "12882 -> 12051",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1785,
+    "referencia": "12882 -> 12074",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1786,
+    "referencia": "12882 -> 13047",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1787,
+    "referencia": "12866 -> 12660",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1788,
+    "referencia": "12891 -> 12125",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1789,
+    "referencia": "12895 -> 10884",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1790,
+    "referencia": "12896 -> 12717",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1791,
+    "referencia": "12902 -> 10464",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1792,
+    "referencia": "12904 -> 10602",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1793,
+    "referencia": "12907 -> 11410",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1794,
+    "referencia": "12952 -> 10032",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1795,
+    "referencia": "12973 -> 10246",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1796,
+    "referencia": "12957 -> 11259",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1797,
+    "referencia": "12959 -> 11369",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1798,
+    "referencia": "12920 -> 11659",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1799,
+    "referencia": "12972 -> 11666",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1800,
+    "referencia": "12971 -> 12881",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1801,
+    "referencia": "12918 -> 11046",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1802,
+    "referencia": "12913 -> 12524",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1803,
+    "referencia": "12912 -> 12669",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1804,
+    "referencia": "12923 -> 10143",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1805,
+    "referencia": "12924 -> 11551",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1806,
+    "referencia": "12925 -> 12497",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1807,
+    "referencia": "12931 -> 11073",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1808,
+    "referencia": "12947 -> 11388",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1809,
+    "referencia": "12947 -> 11660",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1810,
+    "referencia": "12949 -> 11470",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1811,
+    "referencia": "12949 -> 11649",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1812,
+    "referencia": "12951 -> 10862",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1813,
+    "referencia": "12951 -> 11374",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1814,
+    "referencia": "12951 -> 12478",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1815,
+    "referencia": "12985 -> 11214",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1816,
+    "referencia": "12985 -> 11877",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1817,
+    "referencia": "12985 -> 12066",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1818,
+    "referencia": "12985 -> 12192",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1819,
+    "referencia": "12985 -> 12821",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1820,
+    "referencia": "13001 -> 10803",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1821,
+    "referencia": "13000 -> 11985",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1822,
+    "referencia": "13004 -> 10019",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1823,
+    "referencia": "13005 -> 11541",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1824,
+    "referencia": "13007 -> 10049",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1825,
+    "referencia": "13007 -> 10320",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1826,
+    "referencia": "13007 -> 11601",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1827,
+    "referencia": "12994 -> 10592",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1828,
+    "referencia": "12994 -> 10655",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1829,
+    "referencia": "12994 -> 10904",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1830,
+    "referencia": "12994 -> 11155",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1831,
+    "referencia": "12997 -> 11419",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1832,
+    "referencia": "12996 -> 11623",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1833,
+    "referencia": "12994 -> 12904",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1834,
+    "referencia": "13014 -> 10178",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1835,
+    "referencia": "13013 -> 10247",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1836,
+    "referencia": "13014 -> 10249",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1837,
+    "referencia": "13016 -> 11615",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1838,
+    "referencia": "13024 -> 10213",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1839,
+    "referencia": "13023 -> 10796",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1840,
+    "referencia": "13025 -> 10839",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1841,
+    "referencia": "13027 -> 11641",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1842,
+    "referencia": "13021 -> 12038",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1843,
+    "referencia": "13022 -> 12588",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1844,
+    "referencia": "13033 -> 12101",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1845,
+    "referencia": "13033 -> 12836",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1846,
+    "referencia": "13034 -> 10336",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1847,
+    "referencia": "13034 -> 10933",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1848,
+    "referencia": "13037 -> 10905",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1849,
+    "referencia": "13038 -> 11607",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1850,
+    "referencia": "13042 -> 12098",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1851,
+    "referencia": "13052 -> 10888",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1852,
+    "referencia": "13054 -> 10487",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1853,
+    "referencia": "13054 -> 10534",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1854,
+    "referencia": "13054 -> 10548",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1855,
+    "referencia": "13054 -> 11087",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1856,
+    "referencia": "13054 -> 11204",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1857,
+    "referencia": "13054 -> 11277",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1858,
+    "referencia": "13054 -> 11575",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1859,
+    "referencia": "13054 -> 12516",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1860,
+    "referencia": "13054 -> 12659",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1861,
+    "referencia": "13054 -> 12757",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1862,
+    "referencia": "13054 -> 12843",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1863,
+    "referencia": "13006 -> 10055",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1864,
+    "referencia": "13006 -> 10528",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1865,
+    "referencia": "13006 -> 11053",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1866,
+    "referencia": "13006 -> 11092",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1867,
+    "referencia": "13006 -> 11111",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1868,
+    "referencia": "13006 -> 11747",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1869,
+    "referencia": "13006 -> 12005",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1870,
+    "referencia": "13006 -> 12220",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1871,
+    "referencia": "13056 -> 12422",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1872,
+    "referencia": "13006 -> 12586",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1873,
+    "referencia": "13057 -> 12169",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1874,
+    "referencia": "13058 -> 12124",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1875,
+    "referencia": "13059 -> 10638",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1876,
+    "referencia": "13063 -> 12592",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1877,
+    "referencia": "13045 -> 10443",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1878,
+    "referencia": "13046 -> 10793",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1879,
+    "referencia": "13046 -> 10973",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1880,
+    "referencia": "12801 -> 10997",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1881,
+    "referencia": "12801 -> 11296",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1882,
+    "referencia": "12801 -> 11790",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1883,
+    "referencia": "12801 -> 11908",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1884,
+    "referencia": "12801 -> 12735",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1885,
+    "referencia": "10709 -> 12291",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1886,
+    "referencia": "10709 -> 11669",
+    "texto_pt": "pai/mãe de"
+  },
+  {
+    "id": 1887,
+    "referencia": "10885 -> 11069",
+    "texto_pt": "pai/mãe de"
+  }
+]
